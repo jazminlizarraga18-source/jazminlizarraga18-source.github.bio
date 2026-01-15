@@ -1,0 +1,151 @@
+:root {
+  --bg: #f4f6f8;
+  --text: #111;
+  --accent: #00ffcc;
+  --card: #ffffff;
+}
+
+body.dark {
+  --bg: #0b0f14;
+  --text: #e5e7eb;
+  --accent: #00ffcc;
+  --card: #111827;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition: 0.3s;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(135deg, #020617, #0f172a);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 5px;
+}
+
+.controls {
+  margin: 15px 0;
+}
+
+.controls .btn,
+.controls button {
+  background: var(--accent);
+  border: none;
+  padding: 10px 16px;
+  margin: 5px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  color: #000;
+}
+
+nav {
+  margin-top: 15px;
+}
+
+nav a {
+  color: white;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* SECTIONS */
+section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  border-bottom: 2px solid var(--accent);
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* LISTS */
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul li::before {
+  content: "➤ ";
+  color: var(--accent);
+}
+
+/* PROJECT CARDS */
+.project {
+  background: var(--card);
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 10px;
+  border: 1px solid rgba(0,255,204,0.2);
+  box-shadow: 0 0 10px rgba(0,255,204,0.1);
+}
+
+.project a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* FORM */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+}
+
+input, textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #999;
+  font-size: 16px;
+}
+
+button[type="submit"] {
+  background: var(--accent);
+  border: none;
+  padding: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+}
+
+#successMsg {
+  color: limegreen;
+  font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #020617;
+  color: white;
+}
